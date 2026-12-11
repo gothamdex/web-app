@@ -1,0 +1,22 @@
+{
+  "name": "@gothamdex/sdk",
+  "version": "0.0.0",
+  "description": "TypeScript SDK for GothamDEX: EIP-712 order signing and access node client.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "dependencies": {
+    "viem": "2.58.10"
+  }
+}
